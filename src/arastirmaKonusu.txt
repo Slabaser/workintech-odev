@@ -1,0 +1,25 @@
+Senaryo: Basit bir "Notlar Uygulaması" geliştiriliyor.
+
+Kullanıcılar not ekleyebiliyor, listeliyor ve silebiliyor.
+Bu notların hafızada tutulması lazım. Bu iş için;
+String[] dizisi mi kullanmalıyız yoksa ArrayList<String> mi kullanmalıyız?
+Bu ikisinin farklarını araştırınız ve 2-3 maddeyle açıklayınız.
+Hangisini neden seçmeliyiz?
+
+Cevap: Notlar uygulaması için ArrayList<String> kullanmak daha uygundur.
+
+Bunun nedenleri:
+
+1. String[] sabit boyutludur sonradan yeni not eklemek zordur.
+2. ArrayList ise dinamik olarak büyür ve küçülür, not eklemek ve silmek kolaydır.
+3. Eleman silme işlemi ArrayListte çok basit bir komutla yapılabilirken dizide bu işlem daha zordur.
+
+Bu yüzden notları hafızada tutmak için ArrayList tercih edilmelidir.
+
+Mesela böyle:
+
+ArrayList<String> notlar = new ArrayList<>();
+notlar.add("Java öğreniyorum");
+notlar.add("ArrayList araştırıyorum");
+notlar.remove(1);
+
